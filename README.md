@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Privacy-Resources](https://github.com/MarshMeadow/Privacy-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Privacy Resources (Links + GitHub)
 
 A curated list of privacy, security, and digital hygiene resources—documentation, threat modeling, tools, and open-source projects.
